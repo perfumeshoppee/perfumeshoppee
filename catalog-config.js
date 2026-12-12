@@ -1,0 +1,1 @@
+window.SHOP_CONFIG={demo:false,staging:false,firebase:{apiKey:'AIzaSyCaR9-bwJSu0iYOf1EmyYg_FTcqKBRw8do',authDomain:'perfumeshoppee.firebaseapp.com',projectId:'perfumeshoppee',storageBucket:'perfumeshoppee.firebasestorage.app',messagingSenderId:'881208782064',appId:'1:881208782064:web:34881367d79f9b0822e635'}};
